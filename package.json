@@ -1,0 +1,20 @@
+
+{
+  "name": "saucedemo-cypress-smoke",
+  "version": "1.0.0",
+  "description": "Cypress Smoke Testing Suite for SauceDemo",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run",
+    "test:login": "cypress run --spec cypress/e2e/01-login.cy.js",
+    "test:inventory": "cypress run --spec cypress/e2e/02-inventory.cy.js",
+    "test:cart": "cypress run --spec cypress/e2e/03-cart.cy.js",
+    "test:checkout": "cypress run --spec cypress/e2e/04-checkout.cy.js",
+    "test:logout": "cypress run --spec cypress/e2e/05-logout.cy.js",
+    "test:flow": "cypress run --spec cypress/e2e/06-full-purchase-flow.cy.js"
+  },
+  "devDependencies": {
+    "cypress": "^16.0.0"
+  }
+}
